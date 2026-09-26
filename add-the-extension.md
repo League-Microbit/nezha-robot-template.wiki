@@ -6,7 +6,7 @@
 
 Use this path when you already have a project, or want to start from a blank
 one, and only need the robot driving blocks. You get the same `diffDrive` API
-the [template](https://github.com/League-Robotics/nezha-robot-template/wiki/start-from-the-template)
+the [template](https://github.com/League-Microbit/nezha-robot-template/wiki/start-from-the-template)
 uses, without its menu or example programs.
 
 ## 1. Add the extension
@@ -118,7 +118,7 @@ diffDrive.setDefaultSpeed(15)          // cm/s for move and goTo
 
 You don't have to guess these numbers. The template's **cal-wheels** and
 **cal-turn** programs measure them; see
-[Start from the template](https://github.com/League-Robotics/nezha-robot-template/wiki/start-from-the-template).
+[Start from the template](https://github.com/League-Microbit/nezha-robot-template/wiki/start-from-the-template).
 
 ## More
 

@@ -16,7 +16,7 @@ you can copy from.
 3. Paste the repo URL and click **Go ahead!**:
 
    ```
-   https://github.com/League-Robotics/nezha-robot-template
+   https://github.com/League-Microbit/nezha-robot-template
    ```
 
 MakeCode opens the project in the **JavaScript** editor. The DiffDrive
@@ -77,7 +77,7 @@ To add a program called `zigzag`:
 4. Download and flash again. Your program is now on the menu.
 
 For every move, turn and pose function you can call, see
-[Add the DiffDrive extension](https://github.com/League-Robotics/nezha-robot-template/wiki/add-the-extension#the-api-in-one-screen).
+[Add the DiffDrive extension](https://github.com/League-Microbit/nezha-robot-template/wiki/add-the-extension#the-api-in-one-screen).
 It's the same API.
 
 ## Build from the command line (optional)
@@ -86,7 +86,7 @@ If you'd rather work in VS Code and flash from a terminal, clone the repo and
 use the scripts in it:
 
 ```bash
-git clone https://github.com/League-Robotics/nezha-robot-template
+git clone https://github.com/League-Microbit/nezha-robot-template
 cd nezha-robot-template
 npm run setup      # once: installs PXT, the micro:bit target and the extension
 make build         # compile locally (needs Docker), or: make build-cloud
@@ -99,6 +99,6 @@ Codespaces, with Node, Docker and PXT already installed.
 
 ## Just want the calibration image?
 
-Every [release](https://github.com/League-Robotics/nezha-robot-template/releases)
+Every [release](https://github.com/League-Microbit/nezha-robot-template/releases)
 includes a ready-built `nezha-robot-template-<version>.hex`. Drag it onto the
 `MICROBIT` drive. There's nothing to compile.
